@@ -1,0 +1,46 @@
+{
+    "name": "phpnomad/json-schema",
+    "description": "Platform-agnostic JSON Schema validation contract for PHPNomad. Ships interfaces only — pair with a concrete integration package (e.g. opis-json-schema-integration).",
+    "type": "library",
+    "homepage": "https://github.com/phpnomad/json-schema",
+    "readme": "README.md",
+    "license": "MIT",
+    "keywords": [
+        "phpnomad",
+        "json-schema",
+        "validation",
+        "abstraction",
+        "interface"
+    ],
+    "scripts": {
+        "php-cs-fixer": "php-cs-fixer fix",
+        "test": "phpunit"
+    },
+    "autoload": {
+        "psr-4": {
+            "PHPNomad\\JsonSchema\\": "lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PHPNomad\\JsonSchema\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alex Standiford",
+            "email": "alex@standiford.us"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    }
+}
